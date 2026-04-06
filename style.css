@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Moul&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Siemreap&display=swap');
+body{
+    background-color: #ffffff;
+    width: 500px;
+    height: 500px;
+    margin: 0 auto;
+}
+*{
+    font-size: 14px;
+}
+.moul{
+    font-family: 'Moul', cursive;
+    /* font-size: 14px;/ */
+}
+.siemreap{
+    font-family: 'Siemreap', cursive;
+    /* font-size: 14px; */
+    
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+@font-face {
+    font-family: mytacteing;
+    src: url("./Tacteing.ttf");
+}
+.tactieng{
+    text-align: center;
+    font-family:mytacteing ;
+}
+
+.content{
+    text-align: center;
+}
+.under{
+    text-align: end;
+}
+.text{
+    text-align: justify;
+}
+header .img{
+    width: auto;
+    height: 50px;
+}
+main{
+    position: relative;
+}
+
+main::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-image: url("./New Logo iSTAD-12.png");
+    background-size: 350px;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: 0.1;   /* opacity only on image */
+    z-index: -1;
+}
+.footer{
+    border-top:3px solid #2f3e8f;
+    padding:15px;
+    text-align:center;
+      color: #2f3e8f;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-around;
+    margin-top:10px;
+    color: #2f3e8f;
+    
+}
+
+.footer-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    color: #2f3e8f;
+}
+
+.icon{
+    color:#2f3e8f;
+    border:2px solid #2f3e8f;
+    border-radius:50%;
+    padding:8px;
+    font-size:14px;
+}
